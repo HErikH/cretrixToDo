@@ -1,0 +1,32 @@
+.todo-list-wrapper {
+  max-width: 700px;
+  padding: 20px;
+  margin: auto;
+
+  &__title {
+    margin-bottom: 1rem;
+  }
+
+  .todo-list {
+    padding: 2rem;
+    background-color: #f2f2f7;
+    border-radius: 8px;
+
+    &__link {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px;
+      background-color: #f8f9fa;
+      text-decoration: none;
+      color: #3a85f7;
+      border: 1px solid #dee2e6;
+      border-radius: 4px;
+    }
+
+    &__arrow {
+      font-size: 20px;
+      color: #3a85f7;
+    }
+  }
+}

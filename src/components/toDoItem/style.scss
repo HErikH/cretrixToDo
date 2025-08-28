@@ -1,0 +1,27 @@
+.todo-item {
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  margin: 5px 0;
+  background-color: white;
+  border-radius: 8px;
+  &__edit {
+    color: #3a85f7;
+    background: transparent;
+    border: 0;
+    margin-right: 5px;
+    padding: 4px 8px;
+    cursor: pointer;
+  }
+
+  &__delete {
+    color: #dc3545;
+    background: transparent;
+    border: 0;
+    margin-right: 5px;
+    padding: 4px 8px;
+    cursor: pointer;
+  }
+}
